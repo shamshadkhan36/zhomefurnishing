@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Z Home Furnishings | Premium Luxury Interiors Mumbai</title>
+    <meta name="description" content="Experience premium luxury interior furnishings in Mumbai. Custom sofas, mattresses, curtains, window blinds, bed boards, and designer chairs.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet"/>
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/919892880077" class="floating-whatsapp" target="_blank" aria-label="WhatsApp Us">
+        <i class="ri-whatsapp-line"></i>
+    </a>
+
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-z">Z</span>
+                <span class="logo-text">Home Furnishings</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#showcase">Collection</a>
+                <a href="#testimonials">Reviews</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="tel:+919892880077" class="btn btn-outline"><i class="ri-phone-line"></i> 098928 80077</a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="ri-menu-4-line"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Nav -->
+        <div class="mobile-nav" id="mobileNav">
+            <button class="close-menu-btn" id="closeMenuBtn"><i class="ri-close-line"></i></button>
+            <nav class="mobile-nav-links">
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#showcase">Collection</a>
+                <a href="#testimonials">Reviews</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg" style="background-image: url('assets/hero.png');"></div>
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h1 class="hero-title">Redefining <br><span>Luxury Living</span></h1>
+                <p class="hero-subtitle">Bespoke interiors and premium furnishings designed for modern elegance in Mumbai.</p>
+                <div class="hero-cta">
+                    <a href="#showcase" class="btn btn-primary">View Collection</a>
+                    <a href="https://wa.me/919892880077" class="btn btn-secondary"><i class="ri-whatsapp-line"></i> Consult Expert</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Services Grid Section -->
+        <section id="services" class="services section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Our Expertise</span>
+                    <h2 class="section-title">Premium Services</h2>
+                    <p class="section-desc">Discover our comprehensive range of high-end furnishing solutions crafted to perfection.</p>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card" onclick="openModal('sofas-modal')">
+                        <div class="service-img" style="background-image: url('assets/sofa.png');"></div>
+                        <div class="service-content">
+                            <i class="ri-sofa-line service-icon"></i>
+                            <h3>Custom Sofas</h3>
+                            <button class="btn-explore">Explore <i class="ri-arrow-right-line"></i></button>
+                        </div>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="service-card" onclick="openModal('mattresses-modal')">
+                        <div class="service-img" style="background-image: url('assets/mattress.png');"></div>
+                        <div class="service-content">
+                            <i class="ri-hotel-bed-line service-icon"></i>
+                            <h3>Mattresses</h3>
+                            <button class="btn-explore">Explore <i class="ri-arrow-right-line"></i></button>
+                        </div>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="service-card" onclick="openModal('curtains-modal')">
+                        <div class="service-img" style="background-image: url('assets/curtains.png');"></div>
+                        <div class="service-content">
+                            <i class="ri-blinds-line service-icon"></i>
+                            <h3>Curtains</h3>
+                            <button class="btn-explore">Explore <i class="ri-arrow-right-line"></i></button>
+                        </div>
+                    </div>
+                    <!-- Service 4 -->
+                    <div class="service-card" onclick="openModal('bedboards-modal')">
+                        <div class="service-img" style="background-image: url('assets/bedboard.png');"></div>
+                        <div class="service-content">
+                            <i class="ri-layout-top-line service-icon"></i>
+                            <h3>Bed Boards</h3>
+                            <button class="btn-explore">Explore <i class="ri-arrow-right-line"></i></button>
+                        </div>
+                    </div>
+                    <!-- Service 5 -->
+                    <div class="service-card" onclick="openModal('blinds-modal')">
+                        <div class="service-img" style="background-image: url('assets/blinds.png');"></div>
+                        <div class="service-content">
+                            <i class="ri-window-line service-icon"></i>
+                            <h3>Window Blinds</h3>
+                            <button class="btn-explore">Explore <i class="ri-arrow-right-line"></i></button>
+                        </div>
+                    </div>
+                    <!-- Service 6 -->
+                    <div class="service-card" onclick="openModal('chairs-modal')">
+                        <div class="service-img" style="background-image: url('assets/chairs.png');"></div>
+                        <div class="service-content">
+                            <i class="ri-armchair-line service-icon"></i>
+                            <h3>Chairs</h3>
+                            <button class="btn-explore">Explore <i class="ri-arrow-right-line"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Showcase Showcase (Horizontal Scroll or Staggered) -->
+        <section id="showcase" class="showcase section dark-section">
+            <div class="container">
+                <div class="section-header light">
+                    <span class="section-tag">Signature Collection</span>
+                    <h2 class="section-title">Impeccable Craftsmanship</h2>
+                </div>
+                
+                <!-- Sofas Showcase -->
+                <div class="showcase-row">
+                    <div class="showcase-img-wrap gs_reveal gs_reveal_fromLeft">
+                        <img src="assets/sofa.png" alt="Luxury Sofa">
+                    </div>
+                    <div class="showcase-text gs_reveal gs_reveal_fromRight">
+                        <h3 class="gold-text">01. Bespoke Sofas</h3>
+                        <p>Modern luxury sofas tailored to your exact specifications. From L-shape sectionals to premium fabric and leather finishes, we bring your vision to life.</p>
+                        <ul class="luxury-list">
+                            <li><i class="ri-check-line"></i> Custom Sofa Designs</li>
+                            <li><i class="ri-check-line"></i> L-Shape & Sectionals</li>
+                            <li><i class="ri-check-line"></i> Premium Fabric Selection</li>
+                            <li><i class="ri-check-line"></i> Restoration & Repair</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Mattresses Showcase -->
+                <div class="showcase-row reverse">
+                    <div class="showcase-img-wrap gs_reveal gs_reveal_fromRight">
+                        <img src="assets/mattress.png" alt="Premium Mattress">
+                    </div>
+                    <div class="showcase-text gs_reveal gs_reveal_fromLeft">
+                        <h3 class="gold-text">02. Sleep Sanctuaries</h3>
+                        <p>Experience unparalleled comfort with our premium mattresses. Engineered for perfect spinal alignment and deep, restorative sleep.</p>
+                        <ul class="luxury-list">
+                            <li><i class="ri-check-line"></i> Premium Comfort Layers</li>
+                            <li><i class="ri-check-line"></i> Orthopedic Support</li>
+                            <li><i class="ri-check-line"></i> Custom Sizes Available</li>
+                            <li><i class="ri-check-line"></i> Luxury Bedding Solutions</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Curtains & Blinds Showcase -->
+                <div class="showcase-row">
+                    <div class="showcase-img-wrap gs_reveal gs_reveal_fromLeft">
+                        <img src="assets/curtains.png" alt="Elegant Curtains">
+                    </div>
+                    <div class="showcase-text gs_reveal gs_reveal_fromRight">
+                        <h3 class="gold-text">03. Window Dressings</h3>
+                        <p>Elevate your space with designer curtains and modern window blinds. We offer extensive collections of sheer, blackout, and automated solutions.</p>
+                        <ul class="luxury-list">
+                            <li><i class="ri-check-line"></i> Designer Curtains & Fabrics</li>
+                            <li><i class="ri-check-line"></i> Zebra & Roller Blinds</li>
+                            <li><i class="ri-check-line"></i> Premium Wooden Blinds</li>
+                            <li><i class="ri-check-line"></i> Flawless Installation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Slider -->
+        <section id="testimonials" class="testimonials section">
+            <div class="bg-blobs"></div>
+            <div class="container">
+                <div class="section-header center">
+                    <span class="section-tag">Client Stories</span>
+                    <h2 class="section-title">Words of Elegance</h2>
+                </div>
+                
+                <div class="swiper testimonial-swiper">
+                    <div class="swiper-wrapper">
+                        <!-- Slide 1 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card glass">
+                                <div class="rating">
+                                    <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                                </div>
+                                <p class="review-text">"Z Home Furnishings transformed our living room. The custom L-shape sofa is a masterpiece of comfort and design. Truly international standards."</p>
+                                <div class="client-info">
+                                    <div class="client-avatar">A</div>
+                                    <div>
+                                        <h4>Aditi Sharma</h4>
+                                        <span>Mumbai</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card glass">
+                                <div class="rating">
+                                    <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                                </div>
+                                <p class="review-text">"The quality of their orthopedic mattresses and the custom wooden bed board exceeded all our expectations. A premium experience from start to finish."</p>
+                                <div class="client-info">
+                                    <div class="client-avatar">R</div>
+                                    <div>
+                                        <h4>Rahul Verma</h4>
+                                        <span>Bandra West</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card glass">
+                                <div class="rating">
+                                    <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                                </div>
+                                <p class="review-text">"Their sheer and blackout curtains added the exact touch of luxury our new apartment needed. Highly professional installation."</p>
+                                <div class="client-info">
+                                    <div class="client-avatar">P</div>
+                                    <div>
+                                        <h4>Priya Desai</h4>
+                                        <span>Andheri</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <span class="section-tag">Get in Touch</span>
+                        <h2 class="section-title">Design Your Dream Space</h2>
+                        <p class="contact-desc">Visit our showroom or reach out to our design consultants to start your premium furnishing journey.</p>
+                        
+                        <div class="info-items">
+                            <div class="info-item">
+                                <div class="icon-box"><i class="ri-map-pin-line"></i></div>
+                                <div>
+                                    <h4>Visit Us</h4>
+                                    <p>Shop No 1/2, Lakdawala House, S.V Road,<br>Malad West, Mumbai – 400064<br><small>(Opposite McDonald's)</small></p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="icon-box"><i class="ri-phone-line"></i></div>
+                                <div>
+                                    <h4>Call Us</h4>
+                                    <p><a href="tel:+919892880077">098928 80077</a></p>
+                                </div>
+                            </div>
+                            <div class="info-item">
+                                <div class="icon-box"><i class="ri-time-line"></i></div>
+                                <div>
+                                    <h4>Working Hours</h4>
+                                    <p>Mon - Sun: 10:00 AM - 9:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-wrap glass">
+                        <h3>Send an Inquiry</h3>
+                        <form class="contact-form" id="inquiryForm">
+                            <div class="form-group">
+                                <input type="text" id="inquiryName" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="inquiryPhone" placeholder="Phone Number" required>
+                            </div>
+                            <div class="form-group">
+                                <select id="inquiryService" required>
+                                    <option value="" disabled selected>Select Service of Interest</option>
+                                    <option value="sofas">Custom Sofas</option>
+                                    <option value="mattresses">Mattresses</option>
+                                    <option value="curtains">Curtains & Blinds</option>
+                                    <option value="bedboards">Bed Boards</option>
+                                    <option value="chairs">Chairs</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="inquiryMessage" rows="4" placeholder="Your Message"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Send Inquiry</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Google Map Fullwidth -->
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3768.42301988849!2d72.84275031490263!3d19.17670198703058!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b653456885f1%3A0xc3f8f170f81d1ff3!2sMcDonald&#39;s!5e0!3m2!1sen!2sin!4v1684300000000!5m2!1sen!2sin" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo light">
+                    <span class="logo-z">Z</span>
+                    <span class="logo-text">Home Furnishings</span>
+                </a>
+                <p>Curating luxury interiors and bespoke furnishings that reflect your impeccable taste. Crafting elegance in Mumbai.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#services">Services</a>
+                <a href="#showcase">Our Collection</a>
+                <a href="#testimonials">Reviews</a>
+            </div>
+            <div class="footer-links">
+                <h4>Services</h4>
+                <a href="#" onclick="openModal('sofas-modal'); return false;">Custom Sofas</a>
+                <a href="#" onclick="openModal('mattresses-modal'); return false;">Mattresses</a>
+                <a href="#" onclick="openModal('curtains-modal'); return false;">Curtains & Blinds</a>
+                <a href="#" onclick="openModal('bedboards-modal'); return false;">Bed Boards</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Z Home Furnishings. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Service Modals -->
+    <!-- Sofa Modal -->
+    <div id="sofas-modal" class="modal">
+        <div class="modal-overlay" onclick="closeModal('sofas-modal')"></div>
+        <div class="modal-content glass">
+            <button class="close-modal" onclick="closeModal('sofas-modal')"><i class="ri-close-line"></i></button>
+            <div class="modal-grid">
+                <div class="modal-img" style="background-image: url('assets/sofa.png');"></div>
+                <div class="modal-info">
+                    <h2>Custom Sofas</h2>
+                    <p class="gold-text">Crafted for Comfort, Designed for Elegance</p>
+                    <p>Our custom sofas are the centerpiece of any luxury living room. We use the finest fabrics, high-density foam, and solid wood frames to ensure longevity and ultimate comfort.</p>
+                    <ul>
+                        <li>Modern luxury sofa designs</li>
+                        <li>Custom dimensions & L-shape configurations</li>
+                        <li>Premium fabric & leather selections</li>
+                        <li>Sofa repair & re-upholstery customization</li>
+                    </ul>
+                    <a href="https://wa.me/919892880077?text=I'm interested in Custom Sofas" class="btn btn-primary mt-4" target="_blank">Inquire Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Modals for others (abbreviated for brevity, normally you'd build each one, I will build a generic function for the rest to save lines or just duplicate structure) -->
+    <!-- Mattresses Modal -->
+    <div id="mattresses-modal" class="modal">
+        <div class="modal-overlay" onclick="closeModal('mattresses-modal')"></div>
+        <div class="modal-content glass">
+            <button class="close-modal" onclick="closeModal('mattresses-modal')"><i class="ri-close-line"></i></button>
+            <div class="modal-grid">
+                <div class="modal-img" style="background-image: url('assets/mattress.png');"></div>
+                <div class="modal-info">
+                    <h2>Premium Mattresses</h2>
+                    <p class="gold-text">The Foundation of Restorative Sleep</p>
+                    <p>Discover our range of luxury mattresses designed to provide the perfect balance of support and plush comfort.</p>
+                    <ul>
+                        <li>Premium comfort mattresses</li>
+                        <li>Advanced orthopedic support</li>
+                        <li>Custom sizing for bespoke beds</li>
+                        <li>Luxury bedding accessories</li>
+                    </ul>
+                    <a href="https://wa.me/919892880077?text=I'm interested in Mattresses" class="btn btn-primary mt-4" target="_blank">Inquire Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Curtains Modal -->
+    <div id="curtains-modal" class="modal">
+        <div class="modal-overlay" onclick="closeModal('curtains-modal')"></div>
+        <div class="modal-content glass">
+            <button class="close-modal" onclick="closeModal('curtains-modal')"><i class="ri-close-line"></i></button>
+            <div class="modal-grid">
+                <div class="modal-img" style="background-image: url('assets/curtains.png');"></div>
+                <div class="modal-info">
+                    <h2>Luxury Curtains</h2>
+                    <p class="gold-text">Elegance in Every Fold</p>
+                    <p>Dress your windows in sophistication. We offer an exclusive collection of fabrics and styles tailored to your interior design.</p>
+                    <ul>
+                        <li>Designer curtain fabrics</li>
+                        <li>Sheer & heavy blackout options</li>
+                        <li>Motorized & manual tracks</li>
+                        <li>Professional installation</li>
+                    </ul>
+                    <a href="https://wa.me/919892880077?text=I'm interested in Curtains" class="btn btn-primary mt-4" target="_blank">Inquire Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bedboards Modal -->
+    <div id="bedboards-modal" class="modal">
+        <div class="modal-overlay" onclick="closeModal('bedboards-modal')"></div>
+        <div class="modal-content glass">
+            <button class="close-modal" onclick="closeModal('bedboards-modal')"><i class="ri-close-line"></i></button>
+            <div class="modal-grid">
+                <div class="modal-img" style="background-image: url('assets/bedboard.png');"></div>
+                <div class="modal-info">
+                    <h2>Bed Boards & Headboards</h2>
+                    <p class="gold-text">A Statement in Your Bedroom</p>
+                    <p>Our custom bed boards are crafted to add grandeur to your bedroom. From tufted upholstery to sleek wooden finishes.</p>
+                    <ul>
+                        <li>Custom upholstered headboards</li>
+                        <li>Premium wooden bed boards</li>
+                        <li>Modern bed back designs</li>
+                        <li>Complete luxury bedroom furnishing</li>
+                    </ul>
+                    <a href="https://wa.me/919892880077?text=I'm interested in Bed Boards" class="btn btn-primary mt-4" target="_blank">Inquire Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Blinds Modal -->
+    <div id="blinds-modal" class="modal">
+        <div class="modal-overlay" onclick="closeModal('blinds-modal')"></div>
+        <div class="modal-content glass">
+            <button class="close-modal" onclick="closeModal('blinds-modal')"><i class="ri-close-line"></i></button>
+            <div class="modal-grid">
+                <div class="modal-img" style="background-image: url('https://images.unsplash.com/photo-1522771731478-44eb10f44bb5?q=80&w=800&auto=format&fit=crop');"></div>
+                <div class="modal-info">
+                    <h2>Window Blinds</h2>
+                    <p class="gold-text">Modern Light Control</p>
+                    <p>Sleek, functional, and stylish. Our window blinds offer precise light control while complementing your modern decor.</p>
+                    <ul>
+                        <li>Zebra blinds</li>
+                        <li>Roller blinds</li>
+                        <li>Premium wooden blinds</li>
+                        <li>Motorized office blinds</li>
+                    </ul>
+                    <a href="https://wa.me/919892880077?text=I'm interested in Window Blinds" class="btn btn-primary mt-4" target="_blank">Inquire Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chairs Modal -->
+    <div id="chairs-modal" class="modal">
+        <div class="modal-overlay" onclick="closeModal('chairs-modal')"></div>
+        <div class="modal-content glass">
+            <button class="close-modal" onclick="closeModal('chairs-modal')"><i class="ri-close-line"></i></button>
+            <div class="modal-grid">
+                <div class="modal-img" style="background-image: url('https://images.unsplash.com/photo-1592078615290-033ee584e267?q=80&w=800&auto=format&fit=crop');"></div>
+                <div class="modal-info">
+                    <h2>Designer Chairs</h2>
+                    <p class="gold-text">Seating Perfected</p>
+                    <p>Explore our collection of luxury chairs, blending ergonomic support with breathtaking aesthetics for any room.</p>
+                    <ul>
+                        <li>Elegant dining chairs</li>
+                        <li>Ergonomic luxury office chairs</li>
+                        <li>Accent seating & loungers</li>
+                        <li>Bespoke designer chairs</li>
+                    </ul>
+                    <a href="https://wa.me/919892880077?text=I'm interested in Designer Chairs" class="btn btn-primary mt-4" target="_blank">Inquire Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
